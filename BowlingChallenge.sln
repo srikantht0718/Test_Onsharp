@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BowlingGame", "BowlingGame\BowlingGame.csproj", "{9B47C73A-2390-459B-A310-8BA788A2CBBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BowlingGame.Tests", "BowlingGame.Tests\BowlingGame.Tests.csproj", "{53AC6B4F-A89C-40C7-9247-D05771699D53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B47C73A-2390-459B-A310-8BA788A2CBBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B47C73A-2390-459B-A310-8BA788A2CBBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B47C73A-2390-459B-A310-8BA788A2CBBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B47C73A-2390-459B-A310-8BA788A2CBBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53AC6B4F-A89C-40C7-9247-D05771699D53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53AC6B4F-A89C-40C7-9247-D05771699D53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53AC6B4F-A89C-40C7-9247-D05771699D53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53AC6B4F-A89C-40C7-9247-D05771699D53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
